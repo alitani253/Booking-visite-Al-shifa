@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(composer:*)",
+      "Bash(php artisan make:migration:*)",
+      "Bash(php artisan make:model:*)",
+      "Bash(php artisan make:controller:*)",
+      "Bash(php artisan:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(npm run dev)",
+      "Bash(npm run build)",
+      "Bash(mkdir:*)",
+      "Bash(findstr:*)",
+      "Bash(del appServicesTimeSlotGenerator.php)",
+      "Bash(set /p=\"\")",
+      "Bash(cat:*)",
+      "Bash(dir:*)",
+      "Bash(php -i)",
+      "Bash(magick -version)",
+      "Bash(where magick)",
+      "Read(//c/php/**)",
+      "Bash(php -r \"require ''vendor/autoload.php''; use chillerlan\\QRCode\\QRCode; use chillerlan\\QRCode\\QROptions; $options = new QROptions([''outputType'' => QRCode::OUTPUT_IMAGE_PNG, ''scale'' => 10]); $qr = new QRCode($options); $qr->render(''http://test.com'', ''storage/app/public/qrcodes/test.png''); echo ''QR Code PNG généré avec succès!'';\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
